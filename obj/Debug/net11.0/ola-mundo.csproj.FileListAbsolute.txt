@@ -1,0 +1,16 @@
+C:\Users\Wil\projetos\ola-mundo\bin\Debug\net11.0\ola-mundo.exe
+C:\Users\Wil\projetos\ola-mundo\bin\Debug\net11.0\ola-mundo.deps.json
+C:\Users\Wil\projetos\ola-mundo\bin\Debug\net11.0\ola-mundo.runtimeconfig.json
+C:\Users\Wil\projetos\ola-mundo\bin\Debug\net11.0\ola-mundo.runtimeconfig.dev.json
+C:\Users\Wil\projetos\ola-mundo\bin\Debug\net11.0\ola-mundo.dll
+C:\Users\Wil\projetos\ola-mundo\bin\Debug\net11.0\ola-mundo.pdb
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.AssemblyInfoInputs.cache
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.AssemblyInfo.cs
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.csproj.CoreCompileInputs.cache
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.dll
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\refint\ola-mundo.dll
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.pdb
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.genruntimeconfig.cache
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ref\ola-mundo.dll
+C:\Users\Wil\projetos\ola-mundo\obj\Debug\net11.0\ola-mundo.csproj.Up2Date
